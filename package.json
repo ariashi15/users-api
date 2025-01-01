@@ -4,13 +4,12 @@
   "description": "Simplified Supabase Express demo",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js"
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.x.x",
     "cors": "^2.8.5",
-    "dotenv": "^16.x.x",
     "express": "^4.x.x"
   },
   "devDependencies": {
